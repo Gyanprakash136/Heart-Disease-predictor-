@@ -4,10 +4,16 @@ scikit-learn==1.4.2
 matplotlib==3.8.4
 scipy==1.13.0
 tensorflow==2.16.1
-jupyter==1.0.0
-ipython==8.20.0
-fastapi[standard]>=0.124.4
+# development tools (not needed at runtime)
+# jupyter==1.0.0
+# ipython==8.20.0
+fastapi
+uvicorn[standard]
 pydantic>=2.10.0,<3.0.0
-pickle
+# "pickle" is part of the standard library; remove it
+joblib
+streamlit
+requests
+
 
 

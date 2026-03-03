@@ -1,0 +1,8 @@
+# exclude local environment and data
+venv/
+__pycache__/
+*.pyc
+*.pkl
+data/
+models/__pycache__/
+notebook/

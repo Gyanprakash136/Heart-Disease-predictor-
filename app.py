@@ -45,7 +45,8 @@ if st.button("Predict Heart Disease"):
         result = response.json()
         
         if response.status_code == 200:
-            diagnosis = result.get("diagnosis", "Unknown")
+            # API now returns the prediction fields at the top level
+            diagnosis = result.get("diagnosis") or result.get("response", {}).get("diagnosis", "Unknown")
             st.success(f"Predicted Heart disease: **{diagnosis}**")
         else:
             st.error(f"API error: {response.status_code}")
